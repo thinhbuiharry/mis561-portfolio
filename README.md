@@ -40,7 +40,7 @@ Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizo
 - **Adobe Express trainings and badges** ([[badges and work](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/adobe)]):
   - Data Storytelling with Adobe Express (Nov 2026)
   - Product Pitches Using Generative AI (Nov 2026)
-- **Anthropic: AI Fluency: Framework & Foundations** ([[certificate](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/ai)])****
+- **Anthropic: AI Fluency: Framework & Foundations** ([[certificate](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/ai)])
 
 **5. How I Use AI**
 
