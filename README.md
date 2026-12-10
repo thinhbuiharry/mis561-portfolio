@@ -20,7 +20,17 @@ Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizo
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
 [[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/thinh.bui/viz/CardGrowthAnalysis-WildcatRewardsOfferfinal/ExploratoryDashboard)]
 
+**4. Training and Credentials**
 
+- **Power BI Skills Portfolio** (Tableau Public story of my DataCamp certificates): [[View the story](https://public.tableau.com/app/profile/thinh.bui/viz/MicrosoftPowerBITrainingCertificationsThinhBui/PowerBISkillsPortfolio?publish=yes)]
+- **DataCamp Power BI courses** ([[certificates]](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/power-bi)):
+  - Introduction to Power BI (Sep 2026)
+  - Introduction to DAX in Power BI (Oct 2026)
+  - Data Visualization in Power BI (Oct 2026)
+- **Adobe Express trainings and badges** ([[badges and work](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/adobe)]):
+  - Data Storytelling with Adobe Express (Nov 2026)
+  - Product Pitches Using Generative AI (Nov 2026)
+- **Anthropic: AI Fluency: Framework & Foundations** ([[certificate](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/ai)])****
 
 
 
