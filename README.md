@@ -1,7 +1,11 @@
-**1. About Me. 
-Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizona graduate (4.0 GPA) now pursuing an M.S. in Management Information Systems at the Eller College of Management. I've interned as a Global Operations Development Summer Analyst at Bank of America (2026) and as a Data Analyst Intern at Trico Electric Cooperative (2025). In those roles I analyzed data to support operational decisions and turned business needs into practical solutions with cross-functional teams., and links to [[Tableau Public](https://public.tableau.com/app/profile/thinh.bui/vizzes)] and [[LinkedIn](https://www.linkedin.com/in/thinh-bui2004/)].**
+**1. About Me.**
+
+
+Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizona graduate (4.0 GPA) now pursuing an M.S. in Management Information Systems at the Eller College of Management. I've interned as a Global Operations Development Summer Analyst at Bank of America (2026) and as a Data Analyst Intern at Trico Electric Cooperative (2025). In those roles I analyzed data to support operational decisions and turned business needs into practical solutions with cross-functional teams., and links to [[Tableau Public](https://public.tableau.com/app/profile/thinh.bui/vizzes)] and [[LinkedIn](https://www.linkedin.com/in/thinh-bui2004/)].
 
 **2. Featured Work**
+
+
 ### Cap Managed-account discounts at 15%: above it, accounts lose money
 **Client:** Southwest Office Solution · **For:** VP of Sale · **Decision:**what discount rules to include in the new account service policy for FY2026.
 **Recommendation:** Cap the discount rate on Managed accounts at 15%. Accounts at or below 15% average $852 to $1,339 in net contribution, above the $500 target, while every band above 15% averages a loss, down to –$951 in the 20–25% band.
@@ -20,6 +24,12 @@ Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizo
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
 [[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/thinh.bui/viz/CardGrowthAnalysis-WildcatRewardsOfferfinal/ExploratoryDashboard)]
 
+**3. More works**
+
+
+- **Genre Engagement for Advertising Sales** (Tableau): rebranded a public IMDb dashboard to a brand standard, then compared votes per movie by genre to show which 2–3 genres an ad sales team should lead with next year.
+- **Product Profitability Review** (Tableau): broke down e-commerce profit by product subcategory to show where the business loses money. Tables is the biggest loss, so that's where to act first. 
+
 **4. Training and Credentials**
 
 - **Power BI Skills Portfolio** (Tableau Public story of my DataCamp certificates): [[View the story](https://public.tableau.com/app/profile/thinh.bui/viz/MicrosoftPowerBITrainingCertificationsThinhBui/PowerBISkillsPortfolio?publish=yes)]
@@ -32,11 +42,13 @@ Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizo
   - Product Pitches Using Generative AI (Nov 2026)
 - **Anthropic: AI Fluency: Framework & Foundations** ([[certificate](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/ai)])****
 
+**5. How I Use AI**
+
+I use AI as an editor and a sounding board: it tightens my titles and wording, suggests layout ideas, and tests whether the reasoning behind a recommendation holds up. I don't rely on it for the analysis. Every number comes from my own work in Tableau and Excel, I make the recommendation myself, and I check each AI suggestion against my data before I keep it. [[How I apply the AI Fluency framework](https://github.com/thinhbuiharry/mis561-portfolio/tree/main/ai))]
 
 
 
-
-### Course Log ###
+**6. Course Log**
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBi through DataCamp, Adobe Express, and various AI tools
 
 Initial E-Commerce Profitability Analysis, Develop a basic profitability set of dashboards and explain my design, [a link to my tableau public workbook](https://public.tableau.com/views/AdvancinginExcelandTableauPt_1_17894448917840/ExploratoryDash?:language=fr-FR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), If I were doing this again, I'd planned earlier and spent more time cleaning it up.
