@@ -27,8 +27,8 @@ Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizo
 **3. More works**
 
 
-- **Genre Engagement for Advertising Sales** (Tableau): rebranded a public IMDb dashboard to a brand standard, then compared votes per movie by genre to show which 2–3 genres an ad sales team should lead with next year.
-- **Product Profitability Review** (Tableau): broke down e-commerce profit by product subcategory to show where the business loses money. Tables is the biggest loss, so that's where to act first. 
+- **Genre Engagement for Advertising Sales** (Tableau): rebranded a public IMDb dashboard to a brand standard, then compared votes per movie by genre to show which 2–3 genres an ad sales team should lead with next year. [[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/thinh.bui/viz/DataPlusMovies2000-2023_17954112804710/DataMoviesIMDBDashboard)]
+- **Product Profitability Review** (Tableau): broke down e-commerce profit by product subcategory to show where the business loses money. Tables is the biggest loss, so that's where to act first. [[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/thinh.bui/viz/InitialE-CommerceProfitabilityAnalysis_17969231441770/ExploratoryDash)]
 
 **4. Training and Credentials**
 
