@@ -1,4 +1,31 @@
-# mis561-portfolio
+****1. About Me. Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizona graduate (4.0 GPA) now pursuing an M.S. in Management Information Systems at the Eller College of Management. I've interned as a Global Operations Development Summer Analyst at Bank of America (2026) and as a Data Analyst Intern at Trico Electric Cooperative (2025). In those roles I analyzed data to support operational decisions and turned business needs into practical solutions with cross-functional teams., and links to [[Tableau Public](https://public.tableau.com/app/profile/thinh.bui/vizzes)] and [[LinkedIn](https://www.linkedin.com/in/thinh-bui2004/)].**
+**2. Featured Work**
+
+### Cap Managed-account discounts at 15%: above it, accounts lose money
+**Client:** Southwest Office Solution · **For:** VP of Sale · **Decision:**what discount rules to include in the new account service policy for FY2026.
+**Recommendation:** Cap the discount rate on Managed accounts at 15%. Accounts at or below 15% average $852 to $1,339 in net contribution, above the $500 target, while every band above 15% averages a loss, down to –$951 in the 20–25% band.
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/thinh.bui/viz/AccountProfitabilityandServiceTiers_17967921454700/AccountPortfolioDashboard)]
+
+### Replace the 917 non-contactless cards expiring in 2027 or later: skipping 2026 expirations saves $6,208
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** approve exactly one early-replacement batch this quarter using her year-end budget.
+**Recommendation:**  Approve the 917 non-contactless cards expiring in 2027 or later, at $7,336 (917 × $8). Leaving out the 776 cards expiring in 2026 avoids $6,208 on cards the bank would replace anyway.
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/thinh.bui/viz/CardPortfolioReviewfinal/ExploratoryDash)]
+
+### Send the Wildcat Rewards pilot to Texas: 43% of customers qualify at the 670 FICO cutoff
+**Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** which group should recieve the pilot mailing for WildCat Reward
+**Recommendation:** Send the Wildcat Rewards pilot mailing to Texas. At the approved 670 FICO cutoff, 43% of Texas customers (68 of 159) qualify under Credit Risk's guardrails. That's the highest rate among the 10 largest states, and Texas also has the most customers of those 10.
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/thinh.bui/viz/CardGrowthAnalysis-WildcatRewardsOfferfinal/ExploratoryDashboard)]
+
+
+
+
+
+
+
+### Course Log ###
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBi through DataCamp, Adobe Express, and various AI tools
 
 Initial E-Commerce Profitability Analysis, Develop a basic profitability set of dashboards and explain my design, [a link to my tableau public workbook](https://public.tableau.com/views/AdvancinginExcelandTableauPt_1_17894448917840/ExploratoryDash?:language=fr-FR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), If I were doing this again, I'd planned earlier and spent more time cleaning it up.
