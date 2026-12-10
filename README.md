@@ -1,6 +1,7 @@
-****1. About Me. Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizona graduate (4.0 GPA) now pursuing an M.S. in Management Information Systems at the Eller College of Management. I've interned as a Global Operations Development Summer Analyst at Bank of America (2026) and as a Data Analyst Intern at Trico Electric Cooperative (2025). In those roles I analyzed data to support operational decisions and turned business needs into practical solutions with cross-functional teams., and links to [[Tableau Public](https://public.tableau.com/app/profile/thinh.bui/vizzes)] and [[LinkedIn](https://www.linkedin.com/in/thinh-bui2004/)].**
-**2. Featured Work**
+****1. About Me. 
+Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizona graduate (4.0 GPA) now pursuing an M.S. in Management Information Systems at the Eller College of Management. I've interned as a Global Operations Development Summer Analyst at Bank of America (2026) and as a Data Analyst Intern at Trico Electric Cooperative (2025). In those roles I analyzed data to support operational decisions and turned business needs into practical solutions with cross-functional teams., and links to [[Tableau Public](https://public.tableau.com/app/profile/thinh.bui/vizzes)] and [[LinkedIn](https://www.linkedin.com/in/thinh-bui2004/)].**
 
+**2. Featured Work**
 ### Cap Managed-account discounts at 15%: above it, accounts lose money
 **Client:** Southwest Office Solution · **For:** VP of Sale · **Decision:**what discount rules to include in the new account service policy for FY2026.
 **Recommendation:** Cap the discount rate on Managed accounts at 15%. Accounts at or below 15% average $852 to $1,339 in net contribution, above the $500 target, while every band above 15% averages a loss, down to –$951 in the 20–25% band.
