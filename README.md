@@ -1,4 +1,4 @@
-****1. About Me. 
+**1. About Me. 
 Thinh Bui, I am aiming for to becoming a Data Analyst, I'm a University of Arizona graduate (4.0 GPA) now pursuing an M.S. in Management Information Systems at the Eller College of Management. I've interned as a Global Operations Development Summer Analyst at Bank of America (2026) and as a Data Analyst Intern at Trico Electric Cooperative (2025). In those roles I analyzed data to support operational decisions and turned business needs into practical solutions with cross-functional teams., and links to [[Tableau Public](https://public.tableau.com/app/profile/thinh.bui/vizzes)] and [[LinkedIn](https://www.linkedin.com/in/thinh-bui2004/)].**
 
 **2. Featured Work**
